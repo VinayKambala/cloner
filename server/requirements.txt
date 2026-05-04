@@ -1,0 +1,25 @@
+# Core dependencies
+flask
+fastapi
+uvicorn
+requests
+pydantic
+
+# Audio processing
+soundfile
+scipy
+numpy
+noisereduce
+
+# ML/AI
+torch
+transformers
+
+# Enhanced TTS - Emotion & Prosody Processing
+speechbrain
+praat-parselmouth
+pyworld
+openai-whisper
+
+# F5-TTS (install from source)
+# git+https://github.com/SWivid/F5-TTS.git
